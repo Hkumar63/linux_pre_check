@@ -1,0 +1,24 @@
+# RHEL pre-check commands (one shell command per line)
+date
+uptime
+adinfo
+uname -r
+cat /etc/redhat-release
+grep $(uname -r) /etc/jnj-install/jnj-patchver.history | tail -n 1
+ls -l /etc/init.d/localOracle
+df -h | nl
+cat /etc/fstab
+ip a
+ifconfig
+lvs
+vgs
+pvs
+lsblk
+/usr/local/cmcluster/bin/cmviewcl
+mount -av
+systemctl get-default
+df -hP / /var /boot /tmp;vgs vg00
+ps -ef | grep pmon
+pcs status
+cmviewcl
+/orasoft/scripts/sddc/WIP_Scripts/OS_DG_CHECK/oracle_check_data_guard.ksh

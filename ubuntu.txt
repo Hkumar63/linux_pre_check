@@ -1,0 +1,10 @@
+# Ubuntu pre-check commands
+date -u
+uptime
+uname -r
+cat /etc/os-release
+hostnamectl
+df -h
+cat /etc/fstab
+ip a
+

@@ -1,0 +1,9 @@
+# Amazon Linux pre-check commands
+date -u
+uptime
+uname -r
+cat /etc/os-release
+df -h
+cat /etc/fstab
+ip a
+
